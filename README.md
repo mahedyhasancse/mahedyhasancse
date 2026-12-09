@@ -3,11 +3,8 @@
 
 Building scalable software products, intelligent applications, and business automation solutions.
 
-[Portfolio](https://mahedy.loopholder.com/) · [LinkedIn](https://www.linkedin.com/in/eng-mahedy-hasan-mishu) · [Email](mailto:mahedihasancse43@gmail.com)
 
----
-
-### ABOUT
+### Work Area
 
 I'm a Senior Software Engineer passionate about building scalable, reliable, and user-focused software solutions.
 
@@ -25,13 +22,15 @@ I enjoy transforming complex business requirements into practical technology sol
 
 ### TECHNOLOGY STACK
 
-**Backend Engineering**
+**Backend Technology**
   
 PHP · Laravel · NestJS · REST APIs
 
-**Frontend Engineering**
+**Frontend Technology**
 
 React.js · TypeScript · JavaScript · HTML5 · CSS3
+
+
 
 **Mobile Development**
 
@@ -40,15 +39,18 @@ Flutter · Dart
 **Thirdparty API Integration**
 Payment Gateway's, Shipping , LLM Models, Communication Channels  & Social Media, Government  and Private  Organization's
 
+
+
 **Database & Infrastructure**
 
-MySQL · PostgreSQL · AWS · Docker · Linux · VPS
+MySQL · PostgreSQL · AWS · Docker · Linux · VPS · GCP · Azure 
 
 **Artificial Intelligence**
 
 OpenAI · Gemini · LLM Integration · RAG · Internal AI  Agents & Customer Supports · Automation industrial agents 
 
 ---
+
 
 ### ENGINEERING FOCUS
 
@@ -73,6 +75,8 @@ OpenAI · Gemini · LLM Integration · RAG · Internal AI  Agents & Customer Sup
 ### LET'S CONNECT
 
 I'm always interested in discussing software engineering, SaaS products, AI innovation, and technology-driven business solutions.
+
+[Portfolio](https://mahedy.loopholder.com/) · [LinkedIn](https://www.linkedin.com/in/eng-mahedy-hasan-mishu) · [Email](mailto:mahedihasancse43@gmail.com)
 
 - **Website:** https://mahedy.loopholder.com/
 - **LinkedIn:** https://www.linkedin.com/in/eng-mahedy-hasan-mishu
