@@ -72,8 +72,6 @@ OpenAI · Gemini · LLM Integration · RAG · Internal AI  Agents & Customer Sup
 
 I'm always interested in discussing software engineering, SaaS products, AI innovation, and technology-driven business solutions.
 
-[Portfolio](https://mahedy.loopholder.com/) · [LinkedIn](https://www.linkedin.com/in/eng-mahedy-hasan-mishu) · [Email](mailto:mahedihasancse43@gmail.com)
-
 - **Website:** https://mahedy.loopholder.com/
 - **LinkedIn:** https://www.linkedin.com/in/eng-mahedy-hasan-mishu
 - **Email:** mahedihasancse43@gmail.com
