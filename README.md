@@ -1,3 +1,6 @@
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=mahedyhasancse&theme=transparent&hide_border=true)
+
+
 # Eng. Mahedy Hasan
 ### Senior Software Engineer · SaaS Builder · AI Enthusiast
 
@@ -64,13 +67,6 @@ OpenAI · Gemini · LLM Integration · RAG · Internal AI  Agents & Customer Sup
 
 ---
 
-### GITHUB ANALYTICS
-
-
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=mahedyhasancse&theme=transparent&hide_border=true)
-
----
 
 ### LET'S CONNECT
 
