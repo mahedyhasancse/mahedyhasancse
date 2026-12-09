@@ -37,17 +37,16 @@ React.js · TypeScript · JavaScript · HTML5 · CSS3
 
 Flutter · Dart
 
+**Thirdparty API Integration**
+Payment Gateway's, Shipping , LLM Models, Communication Channels  & Social Media, Government  and Private  Organization's
+
 **Database & Infrastructure**
 
 MySQL · PostgreSQL · AWS · Docker · Linux · VPS
 
 **Artificial Intelligence**
 
-OpenAI · Gemini · LLM Integration · RAG · AI Agents · Automation
-
-**Tools & Platforms**
-
-Git · GitHub · Postman · Cursor · GitHub Copilot
+OpenAI · Gemini · LLM Integration · RAG · Internal AI  Agents & Customer Supports · Automation industrial agents 
 
 ---
 
