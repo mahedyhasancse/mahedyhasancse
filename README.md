@@ -75,7 +75,7 @@ I'm always interested in discussing software engineering, SaaS products, AI inno
 - **Website:** https://mahedy.loopholder.com/
 - **LinkedIn:** https://www.linkedin.com/in/eng-mahedy-hasan-mishu
 - **Email:** mahedihasancse43@gmail.com
-
+- **Whatsapp & Phone:** +96652849203
 ---
 
 *Building technology. Solving problems. Creating impact.*
