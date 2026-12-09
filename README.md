@@ -65,9 +65,7 @@ Git · GitHub · Postman · Cursor · GitHub Copilot
 
 ### GITHUB ANALYTICS
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=mahedyhasancse&show_icons=true&hide_border=true&theme=transparent&rank_icon=github)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mahedyhasancse&layout=compact&hide_border=true&theme=transparent)
 
 ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=mahedyhasancse&theme=transparent&hide_border=true)
 
